@@ -109,19 +109,19 @@ const shutdown = async () => {
 // Pre-defined activities to avoid object recreation every interval
 const PRESENCE_ACTIVITIES = Object.freeze([
   {
-    name: '⚡ Kenium 4.9.2 ⚡',
+    name: 'Enfield Music Player',
     type: 1,
-    url: 'https://www.youtube.com/watch?v=tSFp2ESLxyU'
+    url: 'https://irfani.dev'
   },
   {
     name: '{users} users',
     type: 1,
-    url: 'https://www.youtube.com/watch?v=tSFp2ESLxyU'
+    url: 'https://irfani.dev'
   },
   {
     name: '{guilds} servers',
     type: 1,
-    url: 'https://www.youtube.com/watch?v=tSFp2ESLxyU'
+    url: 'https://irfani.dev'
   }
 ])
 

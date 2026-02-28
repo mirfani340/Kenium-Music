@@ -57,9 +57,9 @@ export const createEmbed = (
     .setTitle(`${TITLE_ICONS[type]} ${title}`)
     .setTimestamp()
     .setFooter({
-      text: `${ICONS.tracks} Kenium Music • Playlist System`,
+      text: `${ICONS.tracks} Enfield Music Player`,
       iconUrl:
-        'https://toddythenoobdud.github.io/0a0f3c0476c8b495838fa6a94c7e88c2.png'
+        'https://i.ibb.co.com/3yJQF97m/raf-360x360-075-t-fafafa-ca443f4786-2332240017.jpg'
     })
 
   if (description) embed.setDescription(`\`\`\`fix\n${description}\n\`\`\``)
